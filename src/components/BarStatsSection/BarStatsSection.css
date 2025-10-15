@@ -1,0 +1,255 @@
+:root {
+  --bar-stats-green: #03924A;
+  --bar-stats-gray: #D9D9D9;
+  --bar-stats-cream: #FFF4E2;
+}
+
+.bar-stats-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 116px;
+  background: #002F5A;
+  font-family: var(--fontFamily-primary), -apple-system, Roboto, Helvetica, sans-serif;
+}
+
+.bar-stats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 29px;
+  max-width: 1168px;
+  width: 100%;
+}
+
+/* Header Section */
+.bar-stats-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  width: 100%;
+}
+
+.region-title {
+  width: 547px;
+  color: var(--bar-stats-cream);
+  font-family: var(--fontFamily-primary);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: -1.02px;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.spacer {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+/* Progress Bar */
+.progress-bar-wrapper {
+  width: 565px;
+  height: 74px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.progress-bar-bg {
+  width: 100%;
+  height: 74px;
+  border-radius: 10px;
+  background: var(--bar-stats-gray);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.progress-bar-fill {
+  width: 0%;
+  height: 74px;
+  border-radius: 10px;
+  background: var(--bar-stats-green);
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: width 0.3s ease;
+}
+
+/* Stats Details */
+.stats-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 40px;
+}
+
+.stats-right {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 132px;
+  flex: 1;
+  max-width: 580px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 224px;
+}
+
+.stat-label {
+  color: var(--bar-stats-cream);
+  font-family: var(--fontFamily-primary);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 120%;
+}
+
+.stat-value {
+  color: var(--bar-stats-cream);
+  font-family: var(--fontFamily-primary);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: -1.02px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .bar-stats-section {
+    padding: 80px 60px;
+  }
+  
+  .bar-stats-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .region-title {
+    width: 100%;
+    font-size: 28px;
+    letter-spacing: -0.84px;
+  }
+  
+  .spacer {
+    display: none;
+  }
+  
+  .progress-bar-wrapper {
+    width: 100%;
+    max-width: 565px;
+  }
+  
+  .stats-details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  
+  .stats-right {
+    width: 100%;
+    max-width: 100%;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 968px) {
+  .bar-stats-section {
+    padding: 60px 40px;
+  }
+  
+  .region-title {
+    font-size: 24px;
+    letter-spacing: -0.72px;
+  }
+  
+  .progress-bar-wrapper {
+    height: 60px;
+  }
+  
+  .progress-bar-bg,
+  .progress-bar-fill {
+    height: 60px;
+  }
+  
+  .stat-value {
+    font-size: 28px;
+    letter-spacing: -0.84px;
+  }
+  
+  .stat-label {
+    font-size: 16px;
+  }
+  
+  .stats-right {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bar-stats-section {
+    padding: 40px 24px;
+  }
+  
+  .region-title {
+    font-size: 20px;
+    letter-spacing: -0.6px;
+  }
+  
+  .progress-bar-wrapper {
+    height: 50px;
+  }
+  
+  .progress-bar-bg,
+  .progress-bar-fill {
+    height: 50px;
+  }
+  
+  .stat-value {
+    font-size: 24px;
+    letter-spacing: -0.72px;
+  }
+  
+  .stat-label {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bar-stats-section {
+    padding: 32px 16px;
+  }
+  
+  .region-title {
+    font-size: 18px;
+    letter-spacing: -0.54px;
+  }
+  
+  .progress-bar-wrapper {
+    height: 40px;
+  }
+  
+  .progress-bar-bg,
+  .progress-bar-fill {
+    height: 40px;
+  }
+  
+  .stat-item {
+    min-width: 180px;
+  }
+  
+  .stat-value {
+    font-size: 20px;
+    letter-spacing: -0.6px;
+  }
+  
+  .stat-label {
+    font-size: 14px;
+  }
+}

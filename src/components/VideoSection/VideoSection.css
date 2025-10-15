@@ -1,0 +1,69 @@
+.video-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 648px;
+  padding: 120px 40px;
+  background: url('https://api.builder.io/api/v1/image/assets/TEMP/5f42461e0ce94a5d9a8082a731a3054d423c4396?width=2303') lightgray 50% / cover no-repeat;
+  position: relative;
+  font-family: var(--fontFamily-primary), -apple-system, Roboto, Helvetica, sans-serif;
+}
+
+.video-play-button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  width: 45px;
+  height: 45px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.video-play-button:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+
+.video-play-button:focus {
+  outline: 2px solid #FFF4E2;
+  outline-offset: 4px;
+  border-radius: 50%;
+}
+
+.video-play-button svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .video-section {
+    min-height: 500px;
+    padding: 100px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .video-section {
+    min-height: 400px;
+    padding: 80px 24px;
+  }
+  
+  .video-play-button {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .video-section {
+    min-height: 300px;
+    padding: 60px 16px;
+  }
+  
+  .video-play-button {
+    width: 50px;
+    height: 50px;
+  }
+}

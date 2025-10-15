@@ -1,0 +1,253 @@
+:root {
+  --mission-bg-ivory: #FFF8E1;
+  --mission-dark-blue: #023;
+}
+
+.mission-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 120px 116px;
+  background: var(--mission-bg-ivory);
+  font-family: var(--fontFamily-primary), -apple-system, Roboto, Helvetica, sans-serif;
+}
+
+.mission-container {
+  display: flex;
+  align-items: center;
+  gap: 117px;
+  max-width: 1440px;
+  width: 100%;
+}
+
+/* Content Section */
+.mission-content {
+  display: flex;
+  flex-direction: column;
+  gap: 54px;
+  flex: 1;
+  max-width: 566px;
+}
+
+.mission-header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mission-accent-bar {
+  width: 526px;
+  height: 66px;
+  background: var(--mission-dark-blue);
+}
+
+.mission-title {
+  color: var(--mission-dark-blue);
+  font-family: var(--fontFamily-primary);
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: -1.12px;
+  margin: 0;
+}
+
+.title-highlight {
+  color: #FFF;
+  background: var(--mission-dark-blue);
+  padding: 0 8px;
+  display: inline-block;
+}
+
+.mission-description {
+  color: #000;
+  font-family: var(--fontFamily-primary);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 150%;
+  margin: 0;
+  max-width: 568px;
+}
+
+/* Images Section */
+.mission-images {
+  position: relative;
+  width: 475px;
+  height: 429px;
+  flex-shrink: 0;
+}
+
+.mission-image-primary {
+  width: 354px;
+  height: 236px;
+  object-fit: cover;
+  position: absolute;
+  left: 0;
+  top: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mission-image-secondary {
+  width: 375px;
+  height: 250px;
+  object-fit: cover;
+  position: absolute;
+  left: 100px;
+  top: 179px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .mission-section {
+    padding: 80px 60px;
+  }
+  
+  .mission-container {
+    gap: 60px;
+  }
+  
+  .mission-accent-bar {
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .mission-title {
+    font-size: 48px;
+    letter-spacing: -0.96px;
+  }
+  
+  .mission-images {
+    width: 400px;
+    height: 360px;
+  }
+  
+  .mission-image-primary {
+    width: 300px;
+    height: 200px;
+  }
+  
+  .mission-image-secondary {
+    width: 320px;
+    height: 213px;
+    left: 80px;
+    top: 147px;
+  }
+}
+
+@media (max-width: 968px) {
+  .mission-section {
+    padding: 60px 40px;
+  }
+  
+  .mission-container {
+    flex-direction: column;
+    gap: 60px;
+    align-items: flex-start;
+  }
+  
+  .mission-content {
+    max-width: 100%;
+  }
+  
+  .mission-accent-bar {
+    max-width: 350px;
+    height: 50px;
+  }
+  
+  .mission-title {
+    font-size: 40px;
+    letter-spacing: -0.8px;
+  }
+  
+  .mission-images {
+    width: 100%;
+    max-width: 475px;
+    height: 360px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .mission-section {
+    padding: 40px 24px;
+  }
+  
+  .mission-container {
+    gap: 40px;
+  }
+  
+  .mission-accent-bar {
+    max-width: 280px;
+    height: 40px;
+  }
+  
+  .mission-title {
+    font-size: 32px;
+    letter-spacing: -0.64px;
+  }
+  
+  .mission-description {
+    font-size: 14px;
+  }
+  
+  .mission-images {
+    height: 320px;
+  }
+  
+  .mission-image-primary {
+    width: 260px;
+    height: 173px;
+  }
+  
+  .mission-image-secondary {
+    width: 280px;
+    height: 187px;
+    left: 70px;
+    top: 133px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mission-section {
+    padding: 32px 16px;
+  }
+  
+  .mission-container {
+    gap: 32px;
+  }
+  
+  .mission-accent-bar {
+    max-width: 200px;
+    height: 32px;
+  }
+  
+  .mission-title {
+    font-size: 28px;
+    letter-spacing: -0.56px;
+  }
+  
+  .title-highlight {
+    padding: 0 4px;
+  }
+  
+  .mission-description {
+    font-size: 13px;
+    line-height: 145%;
+  }
+  
+  .mission-images {
+    height: 280px;
+  }
+  
+  .mission-image-primary {
+    width: 220px;
+    height: 147px;
+  }
+  
+  .mission-image-secondary {
+    width: 240px;
+    height: 160px;
+    left: 50px;
+    top: 120px;
+  }
+}

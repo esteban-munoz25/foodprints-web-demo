@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d3fae317.css",
+    "main.js": "/static/js/main.9a6e906d.js",
+    "static/media/WF11077115 20250727_HND_Giulio-dAdamo_001.jpg": "/static/media/WF11077115 20250727_HND_Giulio-dAdamo_001.a3d25ce2b29e6fcc7a9d.jpg",
+    "static/media/WF11077126 20250727_HND_Giulio-dAdamo_012.jpg": "/static/media/WF11077126 20250727_HND_Giulio-dAdamo_012.26b60ccb54f023d02ead.jpg",
+    "index.html": "/index.html",
+    "main.d3fae317.css.map": "/static/css/main.d3fae317.css.map",
+    "main.9a6e906d.js.map": "/static/js/main.9a6e906d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3fae317.css",
+    "static/js/main.9a6e906d.js"
+  ]
+}
