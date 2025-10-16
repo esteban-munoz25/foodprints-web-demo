@@ -1,0 +1,237 @@
+/* Navigation Bar */
+.nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  z-index: 100;
+}
+
+
+.nav-rectangle {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: flex-start;
+  flex-shrink: 0;
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: #FFF;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.nav-content {
+  display: flex;
+  max-width: 1168px;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  margin: 0 auto;
+  padding: 0 136px;
+  height: 109px;
+}
+
+.nav-logos {
+  display: flex;
+  height: 109px;
+  align-items: center;
+  gap: 18px;
+  position: relative;
+}
+
+.wfp-ribbon {
+  width: 82px;
+  height: 109.333px;
+  aspect-ratio: 82.00/109.33;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  position: relative;
+}
+
+.wfp-ribbon-bg {
+  width: 82px;
+  height: 109px;
+  flex-shrink: 0;
+  background: var(--Brand-WFP-Blue-WFP-Blue30);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.wfp-logo {
+  width: 61px;
+  height: 91px;
+  flex-shrink: 0;
+  position: absolute;
+  left: 10px;
+  top: 11px;
+}
+
+.foodprints-text {
+  color: var(--Brand-WFP-Blue-WFP-Blue30);
+  font-family: var(--fontFamily-primary);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+  position: relative;
+}
+
+.nav-options {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  position: relative;
+}
+
+.volume-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.language-frame {
+  display: flex;
+  width: 170px;
+  height: 92px;
+  padding: 32px 0;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.language-toggle {
+  display: flex;
+  height: 27.915px;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  align-self: stretch;
+  background: #FFF;
+  position: relative;
+}
+
+.language-label-left {
+  color: #818D94;
+  font-family: var(--fontFamily-primary);
+  font-size: var(--fontSize-Desktop-75);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  position: relative;
+}
+
+.toggle-controls {
+  width: 52px;
+  height: 28px;
+  position: relative;
+}
+
+.toggle-background {
+  width: 52px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 20px;
+  background: #003F76;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.toggle-circle {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: 27px;
+  top: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+  border: 3px solid #003F76;
+}
+
+.language-label-right {
+  color: #003F76;
+  text-align: right;
+  font-family: var(--fontFamily-primary);
+  font-size: var(--fontSize-Desktop-75);
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%;
+  position: relative;
+}
+
+/* Responsive styles */
+@media (max-width: 1440px) {
+  .nav-content {
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-bar {
+    height: 64px;
+  }
+
+  .nav-rectangle {
+    height: 64px;
+    box-shadow: 0 2px 2px rgba(0,0,0,0.12);
+  }
+
+  .nav-content {
+    padding: 0 16px;
+    flex-direction: row;
+    height: 64px;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .nav-logos {
+    height: 64px;
+    gap: 12px;
+  }
+
+  .wfp-ribbon {
+    width: 56px;
+    height: 74px;
+  }
+
+  .wfp-ribbon-bg, .wfp-ribbon { width:56px; height:74px; }
+
+  .wfp-logo {
+    width: 44px;
+    height: 66px;
+    left: 6px;
+    top: 4px;
+    position: absolute;
+  }
+
+  .foodprints-text {
+    display: none;
+  }
+
+  .nav-options {
+    gap: 12px;
+  }
+
+  .language-frame {
+    width: auto;
+    padding: 0;
+    height: auto;
+    align-items: center;
+  }
+
+  .language-toggle { gap: 6px; height: 28px; }
+  .toggle-controls { width: 44px; height: 24px; }
+  .toggle-background { width: 44px; height: 24px; border-radius: 16px; }
+  .toggle-circle { left: 22px; top: 2px; width: 18px; height: 18px; border-width: 2px; }
+
+  .language-label-left, .language-label-right { font-size: 12px; }
+}

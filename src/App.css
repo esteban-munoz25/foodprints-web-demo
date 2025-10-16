@@ -1,5 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
 
+:root {
+  --Brand-WFP-Blue-WFP-Blue30: #007DBC;
+  --fontFamily-primary: "Open Sans";
+  --fontSize-Desktop-75: 14px;
+  --fontSize-Desktop-500: 34px;
+  --Content-Content5-Ivory-Content5-95: #FBF8EA;
+  --neutral-neutral-100-white: #FFF;
+  --Action-Default-Fill-Primary-Default: #007DBC;
+  --Action-Default-Text-Primary-Default: #FFF;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -13,8 +24,14 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: var(--Brand-WFP-Blue-WFP-Blue30);
 }
 
 .App {
   text-align: left;
+}
+
+.section{
+  padding: 60px 20px;
+  height: 100vh;
 }
