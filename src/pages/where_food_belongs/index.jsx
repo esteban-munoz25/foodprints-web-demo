@@ -1,12 +1,13 @@
 import React from 'react';
+import carmenHero from './assets/carmen_hero.jpg';
 
 const heroStyle = {
     display: 'flex',
     flexDirection: 'column',
     alignItems: 'center',
     justifyContent: 'center',
-    minHeight: '60vh',
-    background: 'linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%)',
+    minHeight: '100vh',
+    background: `url(${carmenHero}) center/cover no-repeat`,
     padding: '3rem 1rem',
     textAlign: 'center',
 };
@@ -15,12 +16,12 @@ const titleStyle = {
     fontSize: '2.5rem',
     fontWeight: 'bold',
     marginBottom: '1rem',
-    color: '#2d3a4a',
+    color: 'white',
 };
 
 const subtitleStyle = {
     fontSize: '1.25rem',
-    color: '#4a5a6a',
+    color: 'white',
     maxWidth: '600px',
 };
 

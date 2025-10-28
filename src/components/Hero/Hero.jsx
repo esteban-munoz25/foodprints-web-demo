@@ -7,6 +7,8 @@ import amazoniaIcon from "./assets/2_Amazonia_icon.svg";
 import InnovationIcon from "./assets/3_Innovation_icon.svg";
 import foodIcon from "./assets/4_Food_icon.svg";
 import title from "./assets/title.svg";
+import { Link } from "react-router-dom";
+
 import WhereFoodBelongsHero from "../../pages/where_food_belongs/index.jsx";
 import AmazoniaHero from "../../pages/amazonia";
 
@@ -15,7 +17,6 @@ gsap.registerPlugin(ScrollTrigger);
 const Hero = () => {
   const containerRef = useRef(null);
   const tlRef = useRef(null);
-
 
   // 🟢 INTRO ANIMATION (runs once on mount)
   useEffect(() => {
@@ -184,7 +185,7 @@ const Hero = () => {
           start: "top top+=50vh",
           end: "+=250%",
           scrub: true,
-          markers: true,
+          markers: false,
           onUpdate: (self) => {
             // Pause floating animation during scroll
             if (splashTween) {
@@ -236,24 +237,41 @@ const Hero = () => {
         0.5 // halfway through the scroll (when splashes are centered)
       );
 
-      // --- Parallax background on mouse move
+      // --- Parallax background + frame-text following the cursor
       let moveBg;
+      let moveText;
       let removeMouse = null;
 
       if (bg) {
         moveBg = gsap.to(bg, { x: 0, y: 0, duration: 0 });
+
+        // Select your frame text element(s)
+        const frameText = containerRef.current?.querySelector(".frame-text");
+        if (frameText)
+          moveText = gsap.to(frameText, { x: 0, y: 0, duration: 0 });
 
         const onMove = (e) => {
           const bounds = containerRef.current.getBoundingClientRect();
           const relX = (e.clientX - bounds.left) / bounds.width - 0.5;
           const relY = (e.clientY - bounds.top) / bounds.height - 0.5;
 
+          // Background moves with cursor (slightly smaller movement)
           gsap.to(bg, {
             x: relX * 12,
             y: relY * 8,
             duration: 0.9,
             ease: "power3.out",
           });
+
+          // Frame text moves towards the cursor (stronger movement)
+          if (frameText) {
+            gsap.to(frameText, {
+              x: relX * 20, // positive multiplier => moves toward mouse
+              y: relY * 15,
+              duration: 0.9,
+              ease: "power3.out",
+            });
+          }
         };
 
         window.addEventListener("mousemove", onMove);
@@ -309,27 +327,24 @@ const Hero = () => {
           <div className="icons-column">
             <img src={title} alt="FoodPrints Title" className="title-icon" />
 
-            <img
-              src={beansIcon}
-              alt="Food Security"
-              className="page-1"
-              onClick={() => setActivePage("whereFood")}
-              style={{ cursor: "pointer" }}
-            />
+              <img
+                src={beansIcon}
+                alt="Food Security"
+                className="page-1"
+                style={{ cursor: "pointer" }}
+              />
 
-            <img
-              src={amazoniaIcon}
-              alt="Amazonia"
-              className="page-2"
-              onClick={() => setActivePage("amazonia")}
-              style={{ cursor: "pointer" }}
-            />
+              <img
+                src={amazoniaIcon}
+                alt="Amazonia"
+                className="page-2"
+                style={{ cursor: "pointer" }}
+              />
 
             <img
               src={InnovationIcon}
               alt="Innovation"
               className="page-3"
-              onClick={() => (window.location.href = "/innovation.html")}
               style={{ cursor: "pointer" }}
             />
 
@@ -337,7 +352,6 @@ const Hero = () => {
               src={foodIcon}
               alt="Food"
               className="page-4"
-              onClick={() => (window.location.href = "/food.html")}
               style={{ cursor: "pointer" }}
             />
           </div>

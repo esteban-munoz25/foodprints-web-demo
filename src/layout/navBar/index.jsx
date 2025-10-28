@@ -1,5 +1,6 @@
 import React from 'react';
 import "./navBar.css";
+import { Link } from "react-router-dom";
 
 function NavBar() {
   return (
@@ -9,11 +10,13 @@ function NavBar() {
         <div className="nav-logos">
           <div className="wfp-ribbon">
             <div className="wfp-ribbon-bg"></div>
-            <img
-              src="https://api.builder.io/api/v1/image/assets/TEMP/c02c60e7f9c0481a34b465cd83d62135ce12413d?width=122"
-              alt="WFP logo"
-              className="wfp-logo"
-            />
+            <Link to="/">
+              <img
+                src="https://api.builder.io/api/v1/image/assets/TEMP/c02c60e7f9c0481a34b465cd83d62135ce12413d?width=122"
+                alt="WFP logo"
+                className="wfp-logo"
+              />
+            </Link>
           </div>
           <div className="foodprints-text">FOODPRINTS</div>
         </div>

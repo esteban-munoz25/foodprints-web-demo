@@ -1,7 +1,7 @@
 import React from "react";
 
 const heroStyle = {
-    minHeight: "60vh",
+    minHeight: "100vh",
     background: "linear-gradient(rgba(34, 49, 63, 0.5), rgba(34, 49, 63, 0.5)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat",
     color: "#fff",
     display: "flex",
