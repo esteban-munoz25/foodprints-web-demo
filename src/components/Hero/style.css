@@ -1,0 +1,373 @@
+.element-web-final {
+  background-color: #057bc0;
+  border: 1px solid;
+  border-color: #ffffff;
+  min-height: 1024px;
+  min-width: 1440px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.element-web-final .bottom-container {
+  align-items: flex-start;
+  background-color: #057bc0;
+  border: 1px solid;
+  border-color: #ffffff;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 40px;
+  left: 0;
+  padding: 15px 19px;
+  position: absolute;
+  width: 100%;
+}
+
+.element-web-final .details {
+  align-items: center;
+  align-self: stretch;
+  display: flex;
+  flex: 0 0 auto;
+  gap: 12px;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+}
+
+.element-web-final .polygon {
+  height: 6.93px;
+  position: relative;
+  width: 6px;
+}
+
+.element-web-final .body-text {
+  align-items: center;
+  color: #ffffff;
+  display: flex;
+  font-family: "PT Mono-Regular", Helvetica;
+  font-size: 10px;
+  font-weight: 400;
+  justify-content: center;
+  letter-spacing: 1.00px;
+  line-height: 10px;
+  margin-top: -1.00px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.element-web-final .sky-con-nubes {
+  height: 1196px;
+  left: calc(50.00% - 720px);
+  position: absolute;
+  top: calc(50.00% - 872px);
+  width: 1448px;
+}
+
+.element-web-final .element-nubes-background {
+  height: 100%;
+  left: 0;
+  object-fit: cover;
+  position: absolute;
+  top: 30.10%;
+  width: 100%;
+}
+
+.element-web-final .animate-cloud-moving {
+  height: 566px;
+  left: calc(50.00% - 691px);
+  overflow: hidden;
+  position: absolute;
+  top: 172px;
+  width: 755px;
+}
+
+.element-web-final .image {
+  background-image: url(./image.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 81px;
+  left: 37px;
+  opacity: 0.7;
+  position: absolute;
+  top: -8px;
+  width: 203px;
+}
+
+.element-web-final .div {
+  background-image: url(./image-2.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 64px;
+  left: 215px;
+  opacity: 0.4;
+  position: absolute;
+  top: 103px;
+  transform: rotate(-180.00deg);
+  width: 162px;
+}
+
+.element-web-final .image-2 {
+  background-image: url(./image-3.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 85px;
+  left: 313px;
+  opacity: 0.4;
+  position: absolute;
+  top: 257px;
+  width: 215px;
+}
+
+.element-web-final .image-3 {
+  background-image: url(./image-4.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 104px;
+  left: -92px;
+  opacity: 0.8;
+  position: absolute;
+  top: 137px;
+  transform: rotate(-180.00deg);
+  width: 260px;
+}
+
+.element-web-final .animate-cloud-moving-2 {
+  height: 566px;
+  left: calc(50.00% + 174px);
+  overflow: hidden;
+  position: absolute;
+  top: 172px;
+  width: 755px;
+}
+
+.element-web-final .image-4 {
+  background-image: url(./image-5.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 81px;
+  left: 37px;
+  opacity: 0.7;
+  position: absolute;
+  top: -8px;
+  width: 203px;
+}
+
+.element-web-final .image-5 {
+  background-image: url(./image-6.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 64px;
+  left: 215px;
+  opacity: 0.4;
+  position: absolute;
+  top: 103px;
+  transform: rotate(-180.00deg);
+  width: 162px;
+}
+
+.element-web-final .image-6 {
+  background-image: url(./image-7.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 85px;
+  left: 313px;
+  opacity: 0.4;
+  position: absolute;
+  top: 257px;
+  width: 215px;
+}
+
+.element-web-final .image-7 {
+  background-image: url(./image-8.png);
+  background-position: 50% 50%;
+  background-size: cover;
+  height: 104px;
+  left: -92px;
+  opacity: 0.8;
+  position: absolute;
+  top: 137px;
+  transform: rotate(-180.00deg);
+  width: 260px;
+}
+
+.element-web-final .title-container {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20.77px;
+  height: 1061px;
+  left: calc(50.00% - 220px);
+  padding: 15.97px;
+  position: absolute;
+  top: 220px;
+  width: 492px;
+}
+
+.element-web-final .titulo {
+  align-self: stretch;
+  height: 178.91px;
+  position: relative;
+  width: 100%;
+}
+
+.element-web-final .title {
+  align-items: center;
+  color: #ffffff;
+  display: flex;
+  font-family: "Open Sans-Italic", Helvetica;
+  font-size: 56px;
+  font-style: italic;
+  font-weight: 400;
+  height: 56px;
+  justify-content: center;
+  left: 1px;
+  letter-spacing: 0;
+  line-height: 56px;
+  position: absolute;
+  top: 6px;
+  white-space: nowrap;
+}
+
+.element-web-final .title-2 {
+  align-items: center;
+  color: #ffffff;
+  display: flex;
+  font-family: "Open Sans-ExtraBold", Helvetica;
+  font-size: 96px;
+  font-weight: 800;
+  height: 96px;
+  justify-content: center;
+  letter-spacing: 0;
+  line-height: 96px;
+  position: absolute;
+  right: 1px;
+  text-align: right;
+  top: 61px;
+  white-space: nowrap;
+}
+
+.element-web-final .line {
+  height: 578.26px;
+  position: relative;
+  width: 1.6px;
+}
+
+.element-web-final .title-container-2 {
+  align-items: center;
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 20.77px;
+  margin-bottom: -1.95px;
+  position: relative;
+  width: 445.68px;
+}
+
+.element-web-final .p {
+  align-items: center;
+  align-self: stretch;
+  color: transparent;
+  display: flex;
+  font-family: "Open Sans-Regular", Helvetica;
+  font-size: 25.6px;
+  font-weight: 400;
+  justify-content: center;
+  letter-spacing: 0;
+  line-height: 35.8px;
+  margin-top: -1.60px;
+  position: relative;
+  text-align: center;
+}
+
+.element-web-final .img {
+  height: 1px;
+  margin-bottom: -1872.12px;
+  margin-left: -437.32px;
+  position: relative;
+  width: 51.12px;
+}
+
+.element-web-final .boton-instance {
+  border: 1.6px solid !important;
+  border-color: transparent !important;
+  border-radius: 6.39px !important;
+  flex: 0 0 auto !important;
+  gap: 15.97px !important;
+  left: unset !important;
+  padding: 12.78px 36.74px !important;
+  top: unset !important;
+}
+
+.element-web-final .design-component-instance-node {
+  font-family: "Open Sans-ExtraBold", Helvetica !important;
+  font-size: 20.8px !important;
+  font-weight: 800 !important;
+  line-height: 20.8px !important;
+  margin-top: -1.60px !important;
+}
+
+.element-web-final .body-text-2 {
+  align-items: center;
+  align-self: stretch;
+  color: transparent;
+  display: flex;
+  font-family: "Open Sans-Italic", Helvetica;
+  font-size: 25.6px;
+  font-style: italic;
+  font-weight: 400;
+  justify-content: center;
+  letter-spacing: 0;
+  line-height: 35.8px;
+  position: relative;
+  text-align: center;
+}
+
+.element-web-final .image-container {
+  bottom: 40px;
+  height: 824px;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.element-web-final .element-montana {
+  aspect-ratio: 2.38;
+  bottom: -35px;
+  height: 467px;
+  left: 0;
+  object-fit: cover;
+  position: absolute;
+  width: 1086px;
+}
+
+.element-web-final .element-montana-2 {
+  aspect-ratio: 2.38;
+  bottom: -53px;
+  height: 388px;
+  object-fit: cover;
+  position: absolute;
+  right: -176px;
+  width: 746px;
+}
+
+.element-web-final .montana {
+  aspect-ratio: 2.81;
+  bottom: -35px;
+  height: 351px;
+  left: calc(50.00% - 720px);
+  object-fit: cover;
+  position: absolute;
+  width: 977px;
+}
+
+.element-web-final .carmen {
+  aspect-ratio: 1.85;
+  bottom: -53px;
+  height: 520px;
+  left: calc(50.00% - 720px);
+  position: absolute;
+  width: 977px;
+}

@@ -1,5 +1,5 @@
 import React from 'react';
-import Hero from './components/Hero';
+import Hero from './components/Hero/Hero';
 import Footer from './layout/footer';
 import './App.css';
 import NavBar from './layout/navBar';
