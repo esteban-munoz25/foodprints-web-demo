@@ -327,19 +327,27 @@ const Hero = () => {
           <div className="icons-column">
             <img src={title} alt="FoodPrints Title" className="title-icon" />
 
-              <img
-                src={beansIcon}
-                alt="Food Security"
-                className="page-1"
-                style={{ cursor: "pointer" }}
-              />
+            <img
+              src={beansIcon}
+              alt="Food Security"
+              className="page-1"
+              onClick={() =>
+                (window.location.href =
+                  "https://d11vh9fhbh2pnu.cloudfront.net/foodprints/honduras/")
+              }
+              style={{ cursor: "pointer" }}
+            />
 
-              <img
-                src={amazoniaIcon}
-                alt="Amazonia"
-                className="page-2"
-                style={{ cursor: "pointer" }}
-              />
+            <img
+              src={amazoniaIcon}
+              alt="Amazonia"
+              className="page-2"
+              onClick={() =>
+                (window.location.href =
+                  "https://d11vh9fhbh2pnu.cloudfront.net/foodprints/amazonia/")
+              }
+              style={{ cursor: "pointer" }}
+            />
 
             <img
               src={InnovationIcon}
